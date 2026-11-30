@@ -48365,15 +48365,16 @@ span.event__banner-xp-currency {
   background-image: -webkit-image-set(url("../images/event/toy-case-premium.webp") type("image/webp"), url("../images/event/toy-case-premium.png") type("image/png"));
   background-image: image-set(url("../images/event/toy-case-premium.webp") type("image/webp"), url("../images/event/toy-case-premium.png") type("image/png"));
 }
+.event__rewards-premium .event__rewards-banner::before {
+  background-image: -webkit-image-set(url("../images/event/banner-bg-christmas-premium.webp") type("image/webp"), url("../images/event/banner-bg-christmas-premium.png") type("image/png"));
+  background-image: image-set(url("../images/event/banner-bg-christmas-premium.webp") type("image/webp"), url("../images/event/banner-bg-christmas-premium.png") type("image/png"));
+}
 
 .event__toys-container {
   position: relative;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: start;
-      -ms-flex-align: start;
-          align-items: flex-start;
   gap: 1.6rem;
   -webkit-box-pack: justify;
       -ms-flex-pack: justify;
@@ -48423,7 +48424,7 @@ span.event__banner-xp-currency {
       -ms-flex-direction: column;
           flex-direction: column;
   row-gap: 1.2rem;
-  height: 15.3rem;
+  min-height: 15.3rem;
   padding: 2rem;
   background: -webkit-gradient(linear, left top, left bottom, from(#1d1d2d), to(#171724));
   background: linear-gradient(180deg, #1d1d2d 0%, #171724 100%);
@@ -48437,6 +48438,7 @@ span.event__banner-xp-currency {
   content: "";
   display: block;
   height: 100%;
+  max-height: 22rem;
   aspect-ratio: 1.06;
 }
 .event__toy--1::before {
@@ -48464,8 +48466,8 @@ span.event__banner-xp-currency {
   background-image: linear-gradient(180deg, #29293f 0%, #1b1b2d 100%);
 }
 .event__toy--open::before {
-  width: 13.5rem;
-  height: auto;
+  height: 140%;
+  max-height: 36rem;
   bottom: 50%;
   aspect-ratio: 0.52;
   -webkit-transform: translateY(50%) rotate(14deg);
@@ -48653,22 +48655,12 @@ span.event__banner-xp-currency {
   -webkit-box-pack: center;
       -ms-flex-pack: center;
           justify-content: center;
-  -webkit-column-gap: 20%;
-     -moz-column-gap: 20%;
-          column-gap: 20%;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
   position: relative;
   margin-top: 6.4rem;
   overflow-x: clip;
-}
-@media (max-width: 1500px) {
-  .event__rewards-banner {
-    -webkit-column-gap: 0;
-       -moz-column-gap: 0;
-            column-gap: 0;
-    -webkit-box-pack: justify;
-        -ms-flex-pack: justify;
-            justify-content: space-between;
-  }
 }
 @media (max-width: 1024px) {
   .event__rewards-banner {
@@ -48712,8 +48704,8 @@ span.event__banner-xp-currency {
 .event__rewards-banner-spine {
   width: 35%;
   aspect-ratio: 0.8;
-  -webkit-transform: translateY(-5%) translateZ(0px) !important;
-          transform: translateY(-5%) translateZ(0px) !important;
+  -webkit-transform: translate(max(-18rem, -7vw), -5%) translateZ(0px) !important;
+          transform: translate(max(-18rem, -7vw), -5%) translateZ(0px) !important;
 }
 @media (max-width: 1500px) {
   .event__rewards-banner-spine {
@@ -48748,10 +48740,22 @@ span.event__banner-xp-currency {
 }
 
 .event__rewards-banner-img {
-  width: 46.2rem;
+  margin-top: max(-13rem, -7vw);
+  width: min(74rem, 34vw);
   aspect-ratio: 2.43;
   background: center/contain no-repeat -webkit-image-set(url("../images/event/banner-title-christmas.webp") type("image/webp"), url("../images/event/banner-title-christmas.png") type("image/png"));
   background: center/contain no-repeat image-set(url("../images/event/banner-title-christmas.webp") type("image/webp"), url("../images/event/banner-title-christmas.png") type("image/png"));
+}
+@media (max-width: 1280px) {
+  .event__rewards-banner-img {
+    margin-top: -7vw;
+  }
+}
+@media (max-width: 1024px) {
+  .event__rewards-banner-img {
+    margin-top: 0;
+    width: 46.2rem;
+  }
 }
 @media (max-width: 768px) {
   .event__rewards-banner-img {
@@ -48760,7 +48764,7 @@ span.event__banner-xp-currency {
 }
 
 .event__rewards-banner-header {
-  margin-top: -6rem;
+  margin-top: max(-6rem, -3vw);
   padding: 1rem;
   background-color: rgba(174, 202, 255, 0.25);
   -webkit-backdrop-filter: blur(0.4rem);
@@ -48769,6 +48773,11 @@ span.event__banner-xp-currency {
   -webkit-transform: rotate(-2deg);
       -ms-transform: rotate(-2deg);
           transform: rotate(-2deg);
+}
+@media (max-width: 1024px) {
+  .event__rewards-banner-header {
+    margin-top: -6rem;
+  }
 }
 @media (max-width: 768px) {
   .event__rewards-banner-header {
@@ -48782,9 +48791,14 @@ span.event__banner-xp-currency {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   color: #EAF3FF;
-  font-size: 2.6rem;
+  font-size: min(4rem, 2vw);
   font-weight: 900;
   text-transform: uppercase;
+}
+@media (max-width: 1024px) {
+  .event__rewards-banner-title {
+    font-size: 2.6rem;
+  }
 }
 @media (max-width: 768px) {
   .event__rewards-banner-title {
@@ -48803,10 +48817,15 @@ span.event__banner-xp-currency {
      -moz-column-gap: 0.8rem;
           column-gap: 0.8rem;
   margin-top: 5.6rem;
-  padding: 1.2rem;
+  padding: min(2rem, 1vw);
   background-image: -webkit-gradient(linear, left top, left bottom, from(#1d1d2d), to(#171724));
   background-image: linear-gradient(180deg, #1d1d2d 0%, #171724 100%);
   border-radius: 1.2rem;
+}
+@media (max-width: 1024px) {
+  .event__rewards-banner-timer {
+    padding: 1.2rem;
+  }
 }
 @media (max-width: 768px) {
   .event__rewards-banner-timer {
@@ -48830,7 +48849,12 @@ span.event__banner-xp-currency {
       -ms-flex-direction: column;
           flex-direction: column;
   row-gap: 0.4rem;
-  min-width: 5.2rem;
+  min-width: min(8rem, 4vw);
+}
+@media (max-width: 1024px) {
+  .event__rewards-banner-timer-item {
+    min-width: 5.2rem;
+  }
 }
 @media (max-width: 768px) {
   .event__rewards-banner-timer-item {
@@ -48838,8 +48862,13 @@ span.event__banner-xp-currency {
   }
 }
 .event__rewards-banner-timer-item > span:first-child {
-  font-size: 2.4rem;
+  font-size: min(4rem, 2vw);
   font-weight: 700;
+}
+@media (max-width: 1024px) {
+  .event__rewards-banner-timer-item > span:first-child {
+    font-size: 2.4rem;
+  }
 }
 @media (max-width: 768px) {
   .event__rewards-banner-timer-item > span:first-child {
@@ -48848,8 +48877,13 @@ span.event__banner-xp-currency {
 }
 .event__rewards-banner-timer-item > span:last-child {
   color: #757599;
-  font-size: 1.3rem;
+  font-size: min(2rem, 1vw);
   font-weight: 300;
+}
+@media (max-width: 1024px) {
+  .event__rewards-banner-timer-item > span:last-child {
+    font-size: 1.3rem;
+  }
 }
 @media (max-width: 768px) {
   .event__rewards-banner-timer-item > span:last-child {
@@ -48881,12 +48915,27 @@ span.event__banner-xp-currency {
 
 .event__rewards-banner-btn {
   margin-top: 6.4rem;
-  min-width: 26rem;
+  min-width: min(36rem, 14vw);
+  height: min(8rem, 4vw);
+}
+@media (max-width: 1024px) {
+  .event__rewards-banner-btn {
+    height: 5.4rem;
+    min-width: 26rem;
+  }
 }
 @media (max-width: 768px) {
   .event__rewards-banner-btn {
     margin-top: 2.4rem;
     min-width: auto;
+  }
+}
+.event__rewards-banner-btn > span {
+  font-size: min(2.4rem, 1vw);
+}
+@media (max-width: 1024px) {
+  .event__rewards-banner-btn > span {
+    font-size: 1.4rem;
   }
 }
 
@@ -49742,6 +49791,9 @@ span.event__banner-xp-currency {
   background-image: linear-gradient(180deg, #161622 0%, #12121f 100%);
   border-radius: 1.2rem;
 }
+.event-leaders--christmas-2 {
+  overflow-x: clip;
+}
 @media (max-width: 1280px) {
   .event-leaders--christmas-2 {
     background: -webkit-gradient(linear, left top, left bottom, color-stop(4rem, rgba(12, 12, 27, 0)), to(#0C0C1B)), center top/140% no-repeat image-set(url("../images/event/bg-christmas-leaders.webp") type("image/webp"), url("../images/event/bg-christmas-leaders.jpg") type("image/jpeg"));
@@ -49760,6 +49812,12 @@ span.event__banner-xp-currency {
     padding-top: 5.6rem;
     background: none;
   }
+}
+.event-leaders--christmas-2 .event__leaders-bg {
+  min-width: 230rem;
+  left: 50%;
+  -webkit-transform: translateX(-50%) translateZ(0px) !important;
+          transform: translateX(-50%) translateZ(0px) !important;
 }
 @media (max-width: 1280px) {
   .event-leaders--christmas-2 .event__leaders-bg {
@@ -49798,7 +49856,12 @@ span.event__banner-xp-currency {
   background: left center/cover no-repeat image-set(url("../images/event/tab-leaders-christmas-img.webp") type("image/webp"), url("../images/event/tab-leaders-christmas-img.png") type("image/png"));
 }
 .event-leaders--christmas-2 .event__leaders-top {
-  height: 39vw;
+  height: 38vw;
+}
+@media (max-width: 2300px) {
+  .event-leaders--christmas-2 .event__leaders-top {
+    height: 86rem;
+  }
 }
 @media (max-width: 1280px) {
   .event-leaders--christmas-2 .event__leaders-top {
