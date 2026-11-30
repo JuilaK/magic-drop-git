@@ -49161,10 +49161,8 @@ span.event__banner-xp-currency {
 }
 
 .event__redeem-empty {
-  -ms-flex-item-align: center;
-      -ms-grid-row-align: center;
-      align-self: center;
   width: 100%;
+  margin: auto 0;
   padding: 1.6rem;
   color: #8484A7;
   font-size: 2rem;
