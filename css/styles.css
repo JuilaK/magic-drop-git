@@ -48209,7 +48209,7 @@ span.event__banner-xp-currency {
   content: "";
   display: block;
   height: 100%;
-  max-height: 24rem;
+  max-height: 22rem;
   aspect-ratio: 1.06;
 }
 .event__toy--1::before {
@@ -48270,15 +48270,9 @@ span.event__banner-xp-currency {
 }
 
 .event__toy-title {
-  max-width: 20rem;
+  max-width: 16rem;
   color: #AAC2E0;
-  font-size: 2.4rem;
-}
-@media (max-width: 1900px) {
-  .event__toy-title {
-    max-width: 16rem;
-    font-size: 1.8rem;
-  }
+  font-size: 1.8rem;
 }
 
 .event__toy-lvl {
@@ -48339,13 +48333,12 @@ span.event__banner-xp-currency {
 }
 .event__toy-banner::before {
   position: absolute;
+  top: 0;
   right: 0;
   bottom: 0;
   content: "";
   display: block;
-  height: 100%;
-  max-height: 28rem;
-  aspect-ratio: 1.57;
+  aspect-ratio: 1.69;
   background: center/cover no-repeat -webkit-image-set(url("../images/event/toy-case.webp") type("image/webp"), url("../images/event/toy-case.png") type("image/png"));
   background: center/cover no-repeat image-set(url("../images/event/toy-case.webp") type("image/webp"), url("../images/event/toy-case.png") type("image/png"));
 }
@@ -48354,13 +48347,8 @@ span.event__banner-xp-currency {
   position: relative;
   max-width: 50%;
   color: #161119;
-  font-size: 2.4rem;
+  font-size: min(1.3vw, 3rem);
   letter-spacing: -0.01em;
-}
-@media (max-width: 1900px) {
-  .event__toy-banner-text {
-    font-size: 1.8rem;
-  }
 }
 @media (max-width: 1024px) {
   .event__toy-banner-text {
@@ -48395,16 +48383,10 @@ span.event__banner-xp-currency {
   font-size: inherit;
 }
 .event__toy-banner-text > span svg {
-  width: 2.4rem;
-  height: 2.4rem;
+  width: min(1.2vw, 3rem);
+  height: min(1.2vw, 3rem);
   -ms-flex-negative: 0;
       flex-shrink: 0;
-}
-@media (max-width: 1900px) {
-  .event__toy-banner-text > span svg {
-    width: 1.8rem;
-    height: 1.8rem;
-  }
 }
 @media (max-width: 1024px) {
   .event__toy-banner-text > span svg {
@@ -49195,13 +49177,6 @@ span.event__banner-xp-currency {
   .event__leaders {
     padding: 0.8rem;
   }
-}
-
-.event__leaders-header {
-  text-align: center;
-}
-.event__leaders-header > img {
-  margin-bottom: 0.8rem;
 }
 
 .event__leaders-top {
