@@ -45848,8 +45848,340 @@ svg.giveaways-distr__progress circle {
     font-size: 4rem;
   }
 }
+.event--birthday .event__leaders, .event--school .event__leaders, .event--halloween .event__leaders, .event--christmas-2 .event__leaders {
+  margin-top: 0;
+  background: transparent;
+}
+.event--birthday .event__leaders-top, .event--school .event__leaders-top, .event--halloween .event__leaders-top, .event--christmas-2 .event__leaders-top {
+  -ms-flex-wrap: nowrap;
+      flex-wrap: nowrap;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__leaders-top, .event--school .event__leaders-top, .event--halloween .event__leaders-top, .event--christmas-2 .event__leaders-top {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+  }
+}
+.event--birthday .event__top-item, .event--school .event__top-item, .event--halloween .event__top-item, .event--christmas-2 .event__top-item {
+  display: -ms-grid;
+  display: grid;
+      grid-template-areas: "avatar subtitle" "avatar title" "avatar price";
+  -ms-grid-rows: auto auto;
+  grid-template-rows: auto auto;
+  -webkit-column-gap: 1.2rem;
+     -moz-column-gap: 1.2rem;
+          column-gap: 1.2rem;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -ms-flex-preferred-size: 25%;
+      flex-basis: 25%;
+  padding-bottom: 9.2rem;
+  background: none;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+}
+@media (max-width: 1280px) {
+  .event--birthday .event__top-item, .event--school .event__top-item, .event--halloween .event__top-item, .event--christmas-2 .event__top-item {
+    -ms-flex-preferred-size: 32%;
+        flex-basis: 32%;
+  }
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item, .event--school .event__top-item, .event--halloween .event__top-item, .event--christmas-2 .event__top-item {
+    -webkit-column-gap: 1.4rem;
+       -moz-column-gap: 1.4rem;
+            column-gap: 1.4rem;
+    width: 32.5rem;
+    padding-bottom: 9rem;
+    padding-top: 5rem;
+    aspect-ratio: 1.46;
+  }
+}
+.event--birthday .event__top-item::before, .event--birthday .event__top-item::after, .event--school .event__top-item::before, .event--school .event__top-item::after, .event--halloween .event__top-item::before, .event--halloween .event__top-item::after, .event--christmas-2 .event__top-item::before, .event--christmas-2 .event__top-item::after {
+  -webkit-transform: translateX(-50%);
+      -ms-transform: translateX(-50%);
+          transform: translateX(-50%);
+  position: absolute;
+  left: 50%;
+  content: "";
+  bottom: 0;
+  display: block;
+}
+@media (max-width: 1024px) {
+  .event--birthday .event__top-item::before, .event--school .event__top-item::before, .event--halloween .event__top-item::before, .event--christmas-2 .event__top-item::before {
+    content: none;
+  }
+}
+.event--birthday .event__top-item::after, .event--school .event__top-item::after, .event--halloween .event__top-item::after, .event--christmas-2 .event__top-item::after {
+  bottom: 2rem;
+  width: 24.6rem;
+  aspect-ratio: 1.46;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item::after, .event--school .event__top-item::after, .event--halloween .event__top-item::after, .event--christmas-2 .event__top-item::after {
+    bottom: 0;
+    width: 32.5rem;
+  }
+}
+.event--birthday .event__top-item--gold, .event--school .event__top-item--gold, .event--halloween .event__top-item--gold, .event--christmas-2 .event__top-item--gold {
+  -webkit-column-gap: 1.4rem;
+     -moz-column-gap: 1.4rem;
+          column-gap: 1.4rem;
+  padding-bottom: 10.2rem;
+  z-index: 1;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item--gold, .event--school .event__top-item--gold, .event--halloween .event__top-item--gold, .event--christmas-2 .event__top-item--gold {
+    width: 32.5rem;
+    padding-bottom: 9rem;
+    padding-top: 5rem;
+    aspect-ratio: 1.46;
+  }
+}
+.event--birthday .event__top-item--gold::after, .event--school .event__top-item--gold::after, .event--halloween .event__top-item--gold::after, .event--christmas-2 .event__top-item--gold::after {
+  bottom: 0.8rem;
+  width: 32.5rem;
+  background: center bottom/contain no-repeat -webkit-image-set(url("../images/event/bg-leader-gold.webp") type("image/webp"), url("../images/event/bg-leader-gold.png") type("image/png"));
+  background: center bottom/contain no-repeat image-set(url("../images/event/bg-leader-gold.webp") type("image/webp"), url("../images/event/bg-leader-gold.png") type("image/png"));
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item--gold::after, .event--school .event__top-item--gold::after, .event--halloween .event__top-item--gold::after, .event--christmas-2 .event__top-item--gold::after {
+    bottom: 0;
+  }
+}
+.event--birthday .event__top-item--gold .event__top-item-user, .event--school .event__top-item--gold .event__top-item-user, .event--halloween .event__top-item--gold .event__top-item-user, .event--christmas-2 .event__top-item--gold .event__top-item-user {
+  width: 8rem;
+  height: 8rem;
+}
+.event--birthday .event__top-item--gold .event__top-item-user::after, .event--school .event__top-item--gold .event__top-item-user::after, .event--halloween .event__top-item--gold .event__top-item-user::after, .event--christmas-2 .event__top-item--gold .event__top-item-user::after {
+  border-width: 0.5rem;
+}
+.event--birthday .event__top-item--gold .event__top-item-place, .event--school .event__top-item--gold .event__top-item-place, .event--halloween .event__top-item--gold .event__top-item-place, .event--christmas-2 .event__top-item--gold .event__top-item-place {
+  width: 3.8rem;
+  height: 3.8rem;
+  margin-bottom: -2.6rem;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item--gold .event__top-item-place, .event--school .event__top-item--gold .event__top-item-place, .event--halloween .event__top-item--gold .event__top-item-place, .event--christmas-2 .event__top-item--gold .event__top-item-place {
+    margin-bottom: -2.4rem;
+  }
+}
+.event--birthday .event__top-item--gold .event__top-item-place::before, .event--birthday .event__top-item--gold .event__top-item-place::after, .event--school .event__top-item--gold .event__top-item-place::before, .event--school .event__top-item--gold .event__top-item-place::after, .event--halloween .event__top-item--gold .event__top-item-place::before, .event--halloween .event__top-item--gold .event__top-item-place::after, .event--christmas-2 .event__top-item--gold .event__top-item-place::before, .event--christmas-2 .event__top-item--gold .event__top-item-place::after {
+  width: 4.3rem;
+  height: 3.9rem;
+}
+.event--birthday .event__top-item--gold .event__top-item-place-numb::before, .event--school .event__top-item--gold .event__top-item-place-numb::before, .event--halloween .event__top-item--gold .event__top-item-place-numb::before, .event--christmas-2 .event__top-item--gold .event__top-item-place-numb::before {
+  width: 3rem;
+  height: 3rem;
+}
+.event--birthday .event__top-item--gold .event__top-item-place-numb span, .event--school .event__top-item--gold .event__top-item-place-numb span, .event--halloween .event__top-item--gold .event__top-item-place-numb span, .event--christmas-2 .event__top-item--gold .event__top-item-place-numb span {
+  font-size: 1.6rem;
+  line-height: 3rem;
+}
+.event--birthday .event__top-item--gold .event__top-item-subtitle, .event--school .event__top-item--gold .event__top-item-subtitle, .event--halloween .event__top-item--gold .event__top-item-subtitle, .event--christmas-2 .event__top-item--gold .event__top-item-subtitle {
+  max-width: 12rem;
+  font-size: 1.3rem;
+}
+.event--birthday .event__top-item--gold .event__top-item-title, .event--school .event__top-item--gold .event__top-item-title, .event--halloween .event__top-item--gold .event__top-item-title, .event--christmas-2 .event__top-item--gold .event__top-item-title {
+  margin-top: 0;
+  max-width: 12rem;
+  font-size: 1.6rem;
+}
+.event--birthday .event__top-item--gold .event__top-item-price span, .event--school .event__top-item--gold .event__top-item-price span, .event--halloween .event__top-item--gold .event__top-item-price span, .event--christmas-2 .event__top-item--gold .event__top-item-price span {
+  font-size: 1.4rem;
+}
+.event--birthday .event__top-item--gold .event__top-item-price svg, .event--school .event__top-item--gold .event__top-item-price svg, .event--halloween .event__top-item--gold .event__top-item-price svg, .event--christmas-2 .event__top-item--gold .event__top-item-price svg {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+.event--birthday .event__top-item--silver, .event--school .event__top-item--silver, .event--halloween .event__top-item--silver, .event--christmas-2 .event__top-item--silver {
+  -webkit-box-ordinal-group: 0;
+      -ms-flex-order: -1;
+          order: -1;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item--silver, .event--school .event__top-item--silver, .event--halloween .event__top-item--silver, .event--christmas-2 .event__top-item--silver {
+    -webkit-box-ordinal-group: 1;
+        -ms-flex-order: 0;
+            order: 0;
+  }
+}
+.event--birthday .event__top-item--silver::after, .event--school .event__top-item--silver::after, .event--halloween .event__top-item--silver::after, .event--christmas-2 .event__top-item--silver::after {
+  background: center bottom/contain no-repeat -webkit-image-set(url("../images/event/bg-leader-silver.webp") type("image/webp"), url("../images/event/bg-leader-silver.png") type("image/png"));
+  background: center bottom/contain no-repeat image-set(url("../images/event/bg-leader-silver.webp") type("image/webp"), url("../images/event/bg-leader-silver.png") type("image/png"));
+}
+.event--birthday .event__top-item--bronze::after, .event--school .event__top-item--bronze::after, .event--halloween .event__top-item--bronze::after, .event--christmas-2 .event__top-item--bronze::after {
+  background: center bottom/contain no-repeat -webkit-image-set(url("../images/event/bg-leader-bronze.webp") type("image/webp"), url("../images/event/bg-leader-bronze.png") type("image/png"));
+  background: center bottom/contain no-repeat image-set(url("../images/event/bg-leader-bronze.webp") type("image/webp"), url("../images/event/bg-leader-bronze.png") type("image/png"));
+}
+.event--birthday .event__top-item-user,
+.event--birthday .event__top-item-place, .event--school .event__top-item-user,
+.event--school .event__top-item-place, .event--halloween .event__top-item-user,
+.event--halloween .event__top-item-place, .event--christmas-2 .event__top-item-user,
+.event--christmas-2 .event__top-item-place {
+  -ms-grid-row: 1;
+  -ms-grid-row-span: 3;
+  -ms-grid-column: 1;
+  grid-area: avatar;
+  z-index: 1;
+}
+.event--birthday .event__top-item-user, .event--school .event__top-item-user, .event--halloween .event__top-item-user, .event--christmas-2 .event__top-item-user {
+  width: 5.6rem;
+  height: 5.6rem;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item-user, .event--school .event__top-item-user, .event--halloween .event__top-item-user, .event--christmas-2 .event__top-item-user {
+    width: 8rem;
+    height: 8rem;
+  }
+}
+@media (any-hover: hover) {
+  .event--birthday .event__top-item-user:hover, .event--school .event__top-item-user:hover, .event--halloween .event__top-item-user:hover, .event--christmas-2 .event__top-item-user:hover {
+    -webkit-transform: scale(1.05);
+        -ms-transform: scale(1.05);
+            transform: scale(1.05);
+  }
+}
+.event--birthday .event__top-item-user::after, .event--school .event__top-item-user::after, .event--halloween .event__top-item-user::after, .event--christmas-2 .event__top-item-user::after {
+  border: 0.4rem solid #03070C;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item-user::after, .event--school .event__top-item-user::after, .event--halloween .event__top-item-user::after, .event--christmas-2 .event__top-item-user::after {
+    border-width: 0.5rem;
+  }
+}
+.event--birthday .event__top-item-place, .event--school .event__top-item-place, .event--halloween .event__top-item-place, .event--christmas-2 .event__top-item-place {
+  width: 2.9rem;
+  height: 2.9rem;
+  margin-bottom: -2rem;
+  -ms-flex-item-align: end;
+      align-self: flex-end;
+  -ms-grid-column-align: center;
+      justify-self: center;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item-place, .event--school .event__top-item-place, .event--halloween .event__top-item-place, .event--christmas-2 .event__top-item-place {
+    width: 3.8rem;
+    height: 3.8rem;
+    margin-bottom: -2.4rem;
+  }
+}
+.event--birthday .event__top-item-place::before, .event--birthday .event__top-item-place::after, .event--school .event__top-item-place::before, .event--school .event__top-item-place::after, .event--halloween .event__top-item-place::before, .event--halloween .event__top-item-place::after, .event--christmas-2 .event__top-item-place::before, .event--christmas-2 .event__top-item-place::after {
+  width: 3rem;
+  height: 2.6rem;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item-place::before, .event--birthday .event__top-item-place::after, .event--school .event__top-item-place::before, .event--school .event__top-item-place::after, .event--halloween .event__top-item-place::before, .event--halloween .event__top-item-place::after, .event--christmas-2 .event__top-item-place::before, .event--christmas-2 .event__top-item-place::after {
+    width: 4.3rem;
+    height: 3.9rem;
+  }
+}
+.event--birthday .event__top-item-place-numb::before, .event--school .event__top-item-place-numb::before, .event--halloween .event__top-item-place-numb::before, .event--christmas-2 .event__top-item-place-numb::before {
+  width: 2.4rem;
+  height: 2.4rem;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item-place-numb::before, .event--school .event__top-item-place-numb::before, .event--halloween .event__top-item-place-numb::before, .event--christmas-2 .event__top-item-place-numb::before {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+.event--birthday .event__top-item-place-numb span, .event--school .event__top-item-place-numb span, .event--halloween .event__top-item-place-numb span, .event--christmas-2 .event__top-item-place-numb span {
+  font-size: 1.4rem;
+  line-height: 2.4rem;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item-place-numb span, .event--school .event__top-item-place-numb span, .event--halloween .event__top-item-place-numb span, .event--christmas-2 .event__top-item-place-numb span {
+    font-size: 1.6rem;
+    line-height: 3rem;
+  }
+}
+.event--birthday .event__top-item-subtitle, .event--school .event__top-item-subtitle, .event--halloween .event__top-item-subtitle, .event--christmas-2 .event__top-item-subtitle {
+  -ms-grid-row: 1;
+  -ms-grid-column: 3;
+  grid-area: subtitle;
+  margin-top: 0;
+  max-width: 10rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #AAC2E0;
+  text-align: left;
+  z-index: 1;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item-subtitle, .event--school .event__top-item-subtitle, .event--halloween .event__top-item-subtitle, .event--christmas-2 .event__top-item-subtitle {
+    max-width: 12rem;
+    font-size: 1.3rem;
+  }
+}
+.event--birthday .event__top-item-title, .event--school .event__top-item-title, .event--halloween .event__top-item-title, .event--christmas-2 .event__top-item-title {
+  -ms-grid-row: 2;
+  -ms-grid-column: 3;
+  grid-area: title;
+  margin-top: 0.2rem;
+  text-align: left;
+  max-width: 10rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  z-index: 1;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item-title, .event--school .event__top-item-title, .event--halloween .event__top-item-title, .event--christmas-2 .event__top-item-title {
+    margin-top: 0;
+    max-width: 12rem;
+    font-size: 1.6rem;
+  }
+}
+.event--birthday .event__top-item-price, .event--school .event__top-item-price, .event--halloween .event__top-item-price, .event--christmas-2 .event__top-item-price {
+  -ms-grid-row: 3;
+  -ms-grid-column: 3;
+  grid-area: price;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -ms-grid-column-align: start;
+      justify-self: start;
+  margin-top: 0.4rem;
+  z-index: 1;
+}
+.event--birthday .event__top-item-price span, .event--school .event__top-item-price span, .event--halloween .event__top-item-price span, .event--christmas-2 .event__top-item-price span {
+  font-size: 1.2rem;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item-price span, .event--school .event__top-item-price span, .event--halloween .event__top-item-price span, .event--christmas-2 .event__top-item-price span {
+    font-size: 1.4rem;
+  }
+}
+.event--birthday .event__top-item-price svg, .event--school .event__top-item-price svg, .event--halloween .event__top-item-price svg, .event--christmas-2 .event__top-item-price svg {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+@media (max-width: 768px) {
+  .event--birthday .event__top-item-price svg, .event--school .event__top-item-price svg, .event--halloween .event__top-item-price svg, .event--christmas-2 .event__top-item-price svg {
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+}
 .event--birthday .event__leaders-table, .event--school .event__leaders-table, .event--halloween .event__leaders-table, .event--christmas-2 .event__leaders-table {
-  margin-top: 1.6rem;
+  margin-top: 0;
+  padding: 1.6rem;
+  background-image: -webkit-gradient(linear, left top, left bottom, from(#161622), to(#12121f));
+  background-image: linear-gradient(180deg, #161622 0%, #12121f 100%);
+  border-radius: 1.2rem;
 }
 .event--birthday {
   background: -webkit-gradient(linear, left top, left bottom, color-stop(90%, transparent), to(#0C0C1B)), top center/100% no-repeat image-set(url("../images/event/bg-banner-birthday.webp") type("image/webp"), url("../images/event/bg-banner-birthday.jpg") type("image/jpg"));
@@ -46766,6 +47098,15 @@ svg.giveaways-distr__progress circle {
 .event--christmas-2:has([data-tab=event-drops-leaders].open) .event__banner-wrap {
   opacity: 0;
   visibility: hidden;
+}
+.event--christmas-2 .event__leaders {
+  background-image: -webkit-gradient(linear, left top, left bottom, from(#161622), to(#12121f));
+  background-image: linear-gradient(180deg, #161622 0%, #12121f 100%);
+}
+.event--christmas-2 .event__leaders-table {
+  padding: 0;
+  background-image: none;
+  border-radius: 0;
 }
 .event--christmas-2 .event-leader::before {
   width: 9rem;
@@ -48270,18 +48611,13 @@ span.event__banner-xp-currency {
 }
 
 .event__toy-title {
-  max-width: 20rem;
+  max-width: 16rem;
   color: #AAC2E0;
-  font-size: 2.4rem;
-}
-@media (max-width: 1900px) {
-  .event__toy-title {
-    max-width: 16rem;
-    font-size: 1.8rem;
-  }
+  font-size: 1.8rem;
 }
 
 .event__toy-lvl {
+  max-width: 18rem;
   color: #93939A;
   font-size: 1.4rem;
 }
@@ -49198,6 +49534,7 @@ span.event__banner-xp-currency {
 }
 
 .event__leaders-header {
+  margin-bottom: 1.2rem;
   text-align: center;
 }
 .event__leaders-header > img {
