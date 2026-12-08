@@ -36,6 +36,8 @@
     
     
     
+        <script src="./libs/spine/spine-webcomponents.min.js"></script>
+    
     <script defer src="./scripts/script.js"></script>
 </head>
 <body>
@@ -1168,15 +1170,38 @@
         <div class="contract  contract--craft">
     <div class="container-sm">
         <h1 class="sr-only">Contracts</h1>
-        <ul class="contract__tabs">
-            <li><button type="button" class="contract__tab contract__tab--low"><span>Low</span></button></li>
-            <li><button type="button" class="contract__tab contract__tab--medium"><span>Medium</span></button></li>
-            <li><button type="button" class="contract__tab contract__tab--high"><span>High</span></button></li>
-            <li><button type="button" class="contract__tab contract__tab--craft ">
-                <span>Craft</span>
-                
-            </button></li>
-        </ul>
+        <div class="contract__controls">
+            <ul class="contract__tabs">
+                <li><button type="button" class="contract__tab contract__tab--low"><span>Low</span></button></li>
+                <li><button type="button" class="contract__tab contract__tab--medium"><span>Medium</span></button></li>
+                <li><button type="button" class="contract__tab contract__tab--high"><span>High</span></button></li>
+                <li><button type="button" class="contract__tab contract__tab--craft ">
+                    <span>Craft</span>
+                    
+                </button></li>
+            </ul>
+            <div class="contract__gloves">
+                <input 
+                    type="radio" 
+                    name="contracts-hands" 
+                    id="contracts-hands-1"
+                    class="contract__glove contract__glove--red js-contract-hands"
+                    value="red"
+                    checked>
+                <label for="contracts-hands-1">
+                    <span class="sr-only">Режим Красные перчатки</span>
+                </label>
+                <input 
+                    type="radio" 
+                    name="contracts-hands" 
+                    id="contracts-hands-2"
+                    class="contract__glove contract__glove--green js-contract-hands"
+                    value="green">
+                <label for="contracts-hands-2">
+                    <span class="sr-only">Режим Зеленые перчатки</span>
+                </label>
+            </div>
+        </div>
         <div class="contract__content">
             <div class="contract__screen contract__screen--milspec">
                 <div class="contract__screen-wrap">
@@ -1363,11 +1388,37 @@
                                 stroke-width="3"
                             />
                         </svg> 
+                    </div>
+                    <div class="contract__chicken">
+                        <spine-skeleton
+                            class="contract__chicken-skel"
+                            overlay-id="chicken"
+                            atlas="./spine/contracts-chicken/chicken.atlas"
+                            skeleton="./spine/contracts-chicken/chicken.json"
+                            fit="contain"
+                            animation="idle">
+                        </spine-skeleton>
+                        <spine-overlay overlay-id="chicken"></spine-overlay>
                     </div>       
                 </div>
             
         </div>
     </div>
+    
+    
+        <div class="contract__hands">
+            <spine-skeleton
+                identifier="contract-hands"
+                class="contract__hands-skel"
+                overlay-id="contract-hands"
+                atlas="./spine/contracts-hands/keyboard.atlas"
+                skeleton="./spine/contracts-hands/keyboard.json"
+                fit="contain"
+                animation="2_arm_red">
+            </spine-skeleton>
+            <spine-overlay overlay-id="contract-hands"></spine-overlay>
+        </div> 
+    
 </div>    
         <div class="contract-inventory container-sm">
     <div class="contract-inventory__header">

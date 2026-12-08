@@ -862,6 +862,36 @@ window.addEventListener('DOMContentLoaded', () => {
 
     // END Upgrade
 
+    // Contract hands switch
+    const contractHandsBtns = document.querySelectorAll('.js-contract-hands');
+
+    const contractHandSkeleton = document.querySelector(
+        'spine-skeleton[identifier="contract-hand"]'
+    );
+    const contractMouseSkeleton = document.querySelector(
+        'spine-skeleton[identifier="contract-hand-mouse"]'
+    );
+    const contractHandsSkeleton = document.querySelector(
+        'spine-skeleton[identifier="contract-hands"]'
+    );
+
+    const updateContractHands = (color) => {
+        contractHandSkeleton?.setAttribute('animation', `1_arm_${color}`);
+        contractMouseSkeleton?.setAttribute('animation', `mouse_${color}`);
+        contractHandsSkeleton?.setAttribute('animation', `2_arm_${color}`);
+    };
+
+    if(contractHandsBtns.length != 0) {
+        contractHandsBtns.forEach((btn) => {
+            btn.addEventListener('change', () => {
+                if (btn.checked) {
+                    updateContractHands(btn.value);
+                }
+            });
+        });
+    }
+    // END Contract hands switch
+
     // Create a contract
     const contractBtn = document.querySelector('.js-contract-btn');
     const contractContainer = document.querySelector('.js-contract-container');

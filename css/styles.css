@@ -23194,25 +23194,11 @@ main:has(.profile-header--vip-bg) {
   position: relative;
   padding-top: 1.8rem;
   background: center bottom/cover no-repeat url("../images/contracts/hero-bg.jpg");
+  overflow-x: clip;
 }
 @media (max-width: 1280px) {
   .contract {
     background: none;
-  }
-}
-.contract::after {
-  position: relative;
-  content: "";
-  display: block;
-  margin: -4.8rem auto 0;
-  max-width: 192rem;
-  width: 100%;
-  aspect-ratio: 6.45;
-  background: center bottom/contain no-repeat url("../images/contracts/hero-hands-bg.png");
-}
-@media (max-width: 1280px) {
-  .contract::after {
-    content: none;
   }
 }
 .contract::before {
@@ -23241,14 +23227,6 @@ main:has(.profile-header--vip-bg) {
 }
 .contract--high .contract__content::before {
   background-color: #C24343;
-}
-.contract--craft {
-  overflow-x: clip;
-}
-.contract--craft::after {
-  left: -14%;
-  aspect-ratio: 5.53;
-  background-image: url("../images/contracts/hero-hands-craft-bg.png");
 }
 .contract--craft .contract__content {
   display: -webkit-box;
@@ -23484,6 +23462,23 @@ main:has(.profile-header--vip-bg) {
   margin-top: 0;
 }
 
+.contract__controls {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 1.6rem;
+}
+@media (max-width: 1280px) {
+  .contract__controls {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+}
+
 .contract__tabs {
   display: -ms-grid;
   display: grid;
@@ -23493,7 +23488,9 @@ main:has(.profile-header--vip-bg) {
       -ms-flex-pack: center;
           justify-content: center;
   gap: 0.8rem;
-  margin: 0 auto;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 1 101.6rem;
+          flex: 0 1 101.6rem;
   max-width: 101.6rem;
   border-radius: 2.2rem;
   padding: 0.8rem;
@@ -23638,6 +23635,52 @@ span.contract__tab-coming svg {
   -ms-flex-negative: 0;
       flex-shrink: 0;
   opacity: 0.6;
+}
+
+.contract__gloves {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 0.8rem;
+  border-radius: 2.2rem;
+  padding: 0.8rem;
+  background-image: -webkit-gradient(linear, left top, left bottom, from(#161622), to(#131321));
+  background-image: linear-gradient(180deg, #161622 0%, #131321 100%);
+}
+@media (max-width: 1280px) {
+  .contract__gloves {
+    display: none;
+  }
+}
+
+.contract__glove {
+  display: none;
+}
+.contract__glove + label {
+  width: 12rem;
+  height: 6.6rem;
+  position: relative;
+  background-image: -webkit-gradient(linear, left top, left bottom, from(#1d1d2d), to(#171724));
+  background-image: linear-gradient(180deg, #1d1d2d 0%, #171724 100%);
+  border-radius: 1.4rem;
+  cursor: pointer;
+}
+.contract__glove + label:before {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+.contract__glove:checked + label {
+  background: -webkit-gradient(linear, left top, left bottom, from(#2A2A38), to(#252531));
+  background: linear-gradient(180deg, #2A2A38 0%, #252531 100%);
+}
+.contract__glove--red + label:before {
+  background: center bottom/contain no-repeat -webkit-image-set(url("../images/contracts/gloves-red.webp") type("image/webp"), url("../images/contracts/gloves-red.png") type("image/png"));
+  background: center bottom/contain no-repeat image-set(url("../images/contracts/gloves-red.webp") type("image/webp"), url("../images/contracts/gloves-red.png") type("image/png"));
+}
+.contract__glove--green + label:before {
+  background: center bottom/contain no-repeat -webkit-image-set(url("../images/contracts/gloves-green.webp") type("image/webp"), url("../images/contracts/gloves-green.png") type("image/png"));
+  background: center bottom/contain no-repeat image-set(url("../images/contracts/gloves-green.webp") type("image/webp"), url("../images/contracts/gloves-green.png") type("image/png"));
 }
 
 .contract__content {
@@ -24769,6 +24812,108 @@ span.contract__tab-coming svg {
 }
 .contract__skin-line path {
   stroke: var(--line-color);
+}
+
+.contract__chicken {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  content: "";
+  display: block;
+  width: 44rem;
+  aspect-ratio: 0.95;
+  -webkit-transform: translate(60%, 20%) translateZ(0) !important;
+          transform: translate(60%, 20%) translateZ(0) !important;
+  pointer-events: none;
+  z-index: 1;
+}
+@media (max-width: 1280px) {
+  .contract__chicken {
+    display: none;
+  }
+}
+
+.contract__chicken-skel {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.contract__hands {
+  position: relative;
+  left: -14%;
+  margin: -8.8rem auto 0;
+  max-width: 192rem;
+  width: 100%;
+  aspect-ratio: 5;
+  pointer-events: none;
+}
+@media (max-width: 1280px) {
+  .contract__hands {
+    display: none;
+  }
+}
+
+.contract__hands-skel {
+  -webkit-transform: translateX(-50%);
+      -ms-transform: translateX(-50%);
+          transform: translateX(-50%);
+  position: absolute;
+  left: 50%;
+  width: 115%;
+  height: 115%;
+  -webkit-transform: translate(-50%, 1%);
+      -ms-transform: translate(-50%, 1%);
+          transform: translate(-50%, 1%);
+}
+
+.contract__hands-wrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end;
+  max-width: 192rem;
+  margin: -10.4rem auto 0;
+  pointer-events: none;
+}
+@media (max-width: 1280px) {
+  .contract__hands-wrap {
+    display: none;
+  }
+}
+
+.contract__hand {
+  position: relative;
+  margin-left: -8%;
+  width: 75%;
+  aspect-ratio: 4.4;
+}
+
+.contract__hand-skel {
+  -webkit-transform: translateX(-50%);
+      -ms-transform: translateX(-50%);
+          transform: translateX(-50%);
+  position: absolute;
+  left: 50%;
+  width: 110%;
+  height: 110%;
+  transform: translateX(-50%);
+}
+
+.contract__hand-mouse {
+  margin-left: -4%;
+  width: 35%;
+  aspect-ratio: 2;
+}
+
+.contract__hand-mouse-skel {
+  width: 110%;
+  height: 110%;
+  -webkit-transform: translateY(30%);
+      -ms-transform: translateY(30%);
+          transform: translateY(30%);
 }
 
 .contract-inventory {

@@ -36,6 +36,8 @@
     
     
     
+        <script src="./libs/spine/spine-webcomponents.min.js"></script>
+    
     <script defer src="./scripts/script.js"></script>
 </head>
 <body>
@@ -1168,20 +1170,43 @@
         <div class="contract contract--low ">
     <div class="container-sm">
         <h1 class="sr-only">Contracts</h1>
-        <ul class="contract__tabs">
-            <li><button type="button" class="contract__tab contract__tab--low"><span>Low</span></button></li>
-            <li><button type="button" class="contract__tab contract__tab--medium"><span>Medium</span></button></li>
-            <li><button type="button" class="contract__tab contract__tab--high"><span>High</span></button></li>
-            <li><button type="button" class="contract__tab contract__tab--craft contract__tab--locked">
-                <span>Craft</span>
-                <span class="contract__tab-coming">
-                    <svg aria-hidden="true">
-                        <use xlink:href="images/sprite.svg#lock-white"></use>
-                    </svg>
-                    Coming soon
-                </span>
-            </button></li>
-        </ul>
+        <div class="contract__controls">
+            <ul class="contract__tabs">
+                <li><button type="button" class="contract__tab contract__tab--low"><span>Low</span></button></li>
+                <li><button type="button" class="contract__tab contract__tab--medium"><span>Medium</span></button></li>
+                <li><button type="button" class="contract__tab contract__tab--high"><span>High</span></button></li>
+                <li><button type="button" class="contract__tab contract__tab--craft contract__tab--locked">
+                    <span>Craft</span>
+                    <span class="contract__tab-coming">
+                        <svg aria-hidden="true">
+                            <use xlink:href="images/sprite.svg#lock-white"></use>
+                        </svg>
+                        Coming soon
+                    </span>
+                </button></li>
+            </ul>
+            <div class="contract__gloves">
+                <input 
+                    type="radio" 
+                    name="contracts-hands" 
+                    id="contracts-hands-1"
+                    class="contract__glove contract__glove--red js-contract-hands"
+                    value="red"
+                    checked>
+                <label for="contracts-hands-1">
+                    <span class="sr-only">Режим Красные перчатки</span>
+                </label>
+                <input 
+                    type="radio" 
+                    name="contracts-hands" 
+                    id="contracts-hands-2"
+                    class="contract__glove contract__glove--green js-contract-hands"
+                    value="green">
+                <label for="contracts-hands-2">
+                    <span class="sr-only">Режим Зеленые перчатки</span>
+                </label>
+            </div>
+        </div>
         <div class="contract__content">
             <div class="contract__screen ">
                 <div class="contract__screen-wrap">
@@ -1404,6 +1429,35 @@
             
         </div>
     </div>
+    
+        <div class="contract__hands-wrap">
+            <div class="contract__hand">
+                <spine-skeleton
+                    identifier="contract-hand"
+                    class="contract__hand-skel"
+                    overlay-id="contract-hand"
+                    atlas="./spine/contracts-hands/keyboard.atlas"
+                    skeleton="./spine/contracts-hands/keyboard.json"
+                    fit="contain"
+                    animation="1_arm_red">
+                </spine-skeleton>
+                <spine-overlay overlay-id="contract-hand"></spine-overlay>
+            </div> 
+            <div class="contract__hand-mouse">
+                <spine-skeleton
+                    identifier="contract-hand-mouse"
+                    class="contract__hand-mouse-skel"
+                    overlay-id="contract-hand-mouse"
+                    atlas="./spine/contract-hand-mouse/mouse.atlas"
+                    skeleton="./spine/contract-hand-mouse/mouse.json"
+                    fit="contain"
+                    animation="mouse_red">
+                </spine-skeleton>
+                <spine-overlay overlay-id="contract-hand-mouse"></spine-overlay>
+            </div> 
+        </div>
+    
+    
 </div>    
         <div class="contract-inventory container-sm">
     <div class="contract-inventory__header">
